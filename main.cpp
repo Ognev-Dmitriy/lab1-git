@@ -40,40 +40,40 @@ int main()
 			break;
 
 		case 1:
-			cout << "Enter ellipse semi-axis a: ";
+			cout << "Enter ellipse semi-axis a in cm: ";
 			do
 			{
 				cin >> a;
 				if (a < 0) cout << "Semi-axis can't be less than zero. Repeat input: ";
 			} while (a < 0);
 
-			cout << "Enter ellipse semi-axis b: ";
+			cout << "Enter ellipse semi-axis b in cm: ";
 			do
 			{
 				cin >> b;
 				if (b < 0) cout << "Semi-axis can't be less than zero. Repeat input: ";
 			} while (b < 0);
 
-			cout << "Ellipse area = " << ellipseArea(a, b) << "\n";
+			cout << "Ellipse area = " << ellipseArea(a, b) << " cm^2\n";
 
 			break;
 
 		case 2:
-			cout << "Enter ellipse semi-axis a: ";
+			cout << "Enter ellipse semi-axis a in cm: ";
 			do
 			{
 				cin >> a;
 				if (a < 0) cout << "Semi-axis can't be less than zero. Repeat input: ";
 			} while (a < 0);
 
-			cout << "Enter ellipse semi-axis b: ";
+			cout << "Enter ellipse semi-axis b in cm: ";
 			do
 			{
 				cin >> b;
 				if (b < 0) cout << "Semi-axis can't be less than zero. Repeat input: ";
 			} while (b < 0);
 
-			cout << "Ellipse perimeter = " << ellipsePerimeter(a, b) << "\n";
+			cout << "Ellipse perimeter = " << ellipsePerimeter(a, b) << " cm\n";
 
 			break;
 
