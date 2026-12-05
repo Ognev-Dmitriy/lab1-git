@@ -13,6 +13,12 @@ double ellipseArea(double a, double b)
 	return PI * a * b;
 }
 
+//Периметр эллипса
+double ellipsePerimeter(double a, double b)
+{
+	return PI * (3 * (a + b) - sqrt((3 * a + b) * (a + 3 * b)));
+}
+
 //Главная функция: меню
 int main()
 {
@@ -23,6 +29,7 @@ int main()
 		cout << "\nNumbers of options:\n";
 		cout << "0. Exit\n";
 		cout << "1. ellipse area\n";
+		cout << "2. ellipse perimeter\n";
 		cout << "choose option: ";
 		cin >> n;
 
@@ -48,6 +55,25 @@ int main()
 			} while (b < 0);
 
 			cout << "Ellipse area = " << ellipseArea(a, b) << "\n";
+
+			break;
+
+		case 2:
+			cout << "Enter ellipse semi-axis a: ";
+			do
+			{
+				cin >> a;
+				if (a < 0) cout << "Semi-axis can't be less than zero. Repeat input: ";
+			} while (a < 0);
+
+			cout << "Enter ellipse semi-axis b: ";
+			do
+			{
+				cin >> b;
+				if (b < 0) cout << "Semi-axis can't be less than zero. Repeat input: ";
+			} while (b < 0);
+
+			cout << "Ellipse perimeter = " << ellipsePerimeter(a, b) << "\n";
 
 			break;
 
