@@ -26,7 +26,7 @@ int main()
 	int n;
 	do
 	{
-		cout << "\nNumbers of options:\n";
+		cout << "\nExperiment A. Numbers of options:\n";
 		cout << "0. Exit\n";
 		cout << "1. ellipse area\n";
 		cout << "2. ellipse perimeter\n";
